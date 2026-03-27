@@ -1,0 +1,312 @@
+.home { 
+  min-height: 100%; 
+}
+
+/* =========================
+   HERO
+   ========================= */
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 140px 0 140px;
+  overflow: hidden;
+
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,0.95)),
+    url('../../assets/pills.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* OJO: esta línea estaba mal en tu CSS porque tiene comillas.
+     position: 'relative';  <-- se elimina */
+  opacity: 1;
+}
+
+.hero h1{
+  font-size: clamp(26px, 3.5vw, 40px);
+  line-height: 1.15;
+  letter-spacing: .2px;
+  margin: 0 0 14px;
+  font-weight: 800;
+}
+
+.hero p{
+  color: var(--muted);
+  font-size: 16px;
+  margin: 0 0 24px;
+}
+
+.hero-subtitle{
+  color: var(--muted);
+  font-size: 16px;
+  margin: 0 0 22px;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.75);
+  backdrop-filter: blur(0.2px);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+/* Acciones */
+.hero-actions{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.btn-primary{
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  background: var(--primary, #2563eb);
+  color: #fff;
+  box-shadow: 0 10px 22px rgba(37, 99, 235, 0.18);
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+
+.btn-primary:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 14px 28px rgba(37, 99, 235, 0.22);
+}
+
+/* CTA secundario */
+.hero-secondary{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+}
+
+.btn-link{
+  text-decoration: none;
+  font-weight: 700;
+  color: var(--primary, #2563eb);
+  opacity: 0.95;
+}
+
+.btn-link:hover{
+  text-decoration: underline;
+}
+
+.dot{
+  color: rgba(100, 116, 139, 0.9);
+}
+
+/* =========================
+   BLOQUE DE CONFIANZA
+   ========================= */
+.trust-box{
+  margin: 18px auto 0;
+  max-width: 820px;
+  padding: 16px 16px;
+  border-radius: 16px;
+
+  background: rgba(255,255,255,0.92);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+}
+
+.trust-title{
+  margin: 0 0 6px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.trust-text{
+  margin: 0 0 12px;
+  color: rgba(51, 65, 85, 0.92);
+  line-height: 1.5;
+}
+
+/* =========================
+   SECCIONES INFO
+   ========================= */
+.info{
+  padding: 56px 0;
+  background: #fff;
+}
+
+.info.alt{
+  background: rgba(248, 250, 252, 1);
+}
+
+.info h2{
+  font-size: 22px;
+  margin: 0 0 10px;
+  text-align: center;
+}
+
+.info-subtitle{
+  text-align: center;
+  color: var(--muted);
+  max-width: 820px;
+  margin: 0 auto 24px;
+  line-height: 1.5;
+}
+
+/* Pasos */
+.steps{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.step{
+  background: #fff;
+  border: 1px solid rgba(226, 232, 240, 1);
+  border-radius: 16px;
+  padding: 16px;
+  text-align: left;
+  box-shadow: 0 10px 22px rgba(15, 23, 42, 0.04);
+}
+
+.step-number{
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+  color: #fff;
+  background: var(--primary, #2563eb);
+  margin-bottom: 10px;
+}
+
+.step h3{
+  margin: 0 0 6px;
+  color: #0f172a;
+  font-size: 1rem;
+}
+
+.step p{
+  margin: 0;
+  color: rgba(51, 65, 85, 0.92);
+  line-height: 1.45;
+}
+
+.step-icon {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+}
+
+.step-icon img {
+  width: 50%;
+  height: auto;
+}
+
+/* Tips */
+.tips{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.tip{
+  background: #fff;
+  border: 1px solid rgba(226, 232, 240, 1);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 10px 22px rgba(15, 23, 42, 0.04);
+}
+
+.tip h3{
+  margin: 0 0 6px;
+  color: #0f172a;
+  font-size: 1rem;
+}
+
+.tip p{
+  margin: 0;
+  color: rgba(51, 65, 85, 0.92);
+  line-height: 1.45;
+}
+
+/* =========================
+   DESTACADOS
+   ========================= */
+.destacados { 
+  padding: 8px 0 56px; 
+}
+
+.destacados h2{
+  font-size: 22px;
+  margin: 2rem 0;
+}
+
+.section-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn-ghost{
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(226, 232, 240, 1);
+  color: #0f172a;
+  text-decoration: none;
+  background: #fff;
+  font-weight: 700;
+}
+
+.btn-ghost:hover{
+  background: rgba(248, 250, 252, 1);
+}
+
+.btn-random{
+  text-decoration: none;
+  font-weight: 700;
+  color: var(--primary, #2563eb);
+  background-color: var(--bg);
+  opacity: 0.95;
+}
+
+.btn-random:hover{
+  text-decoration: underline;  
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 980px){
+  .steps{
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .tips{
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px){
+  .hero{
+    padding: 110px 0 110px;
+  }
+
+  .steps{
+    grid-template-columns: 1fr;
+  }
+
+  .hero-secondary{
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .dot{
+    display: none;
+  }
+}

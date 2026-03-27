@@ -1,0 +1,126 @@
+/* ====== Card contenedora ====== */
+.med-card {
+  position: relative;
+  background: var(--card);
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+  padding: 14px 14px 16px;
+  display: flex;  
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.med-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.12);
+}
+
+/* ====== Botón de favorito (estrella) ====== */
+.med-card__fav {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #9ca3af;
+  transition: background 0.02s ease, color 0.02s ease, transform 0.08s ease;
+}
+
+.med-card__fav:hover {
+  background: #eff6ff;
+  transform: translateY(-1px);
+}
+
+.med-card__fav.is-fav {
+  color: #f59e0b; /* estrella dorada */
+}
+
+/* ====== Imagen ====== */
+.med-card__image-wrap {
+  width: 100%;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  background: #fff;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* tamaño razonable sin verse gigante */
+  aspect-ratio: 4 / 3; /* mantiene proporción 4:3 */
+}
+
+.med-card__image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain; /* que no se deforme */
+  transition: transform 0.18s ease;
+}
+
+.med-card__image--placeholder {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.med-card:hover .med-card__image {
+  transform: scale(1.03);
+}
+
+/* ====== Cuerpo de la card ====== */
+.med-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  height: 100%;
+}
+
+/* ====== Texto ====== */
+.med-card__title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 2px;
+  line-height: 1.25;
+}
+
+.med-card__farmacia {
+  font-size: 14px;
+  color: var(--primary-600);
+  margin: 0;
+}
+
+.med-card__activos {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0 0 6px;
+}
+
+
+.med-card__price {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--primary-600);
+  margin: 4px 0 8px;
+}
+
+.med-card__link {
+  margin-top: auto;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.med-card__link:hover {
+  text-decoration: underline;
+}

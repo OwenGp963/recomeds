@@ -1,0 +1,91 @@
+.auth { 
+  padding: 32px 0 64px; 
+}
+
+.auth-card {
+  max-width: 420px; margin: 0 auto; background: var(--card);
+  border: 1px solid var(--border); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 24px;
+}
+
+.auth-title { 
+  margin: 0 0 12px; 
+}
+
+.auth-form { 
+  display: grid; 
+  gap: 12px; 
+}
+
+.auth-form label { 
+  display: grid; 
+  gap: 6px; 
+  font-weight: 600; 
+  font-size: 14px; 
+}
+
+.auth-form input {
+  padding: 12px 14px; 
+  border:1px solid var(--border); 
+  border-radius: 10px;
+  background:#fff; 
+  outline: none;
+}
+
+.auth-error { 
+  background:#fee2e2; 
+  color:#991b1b; 
+  padding:10px 12px; 
+  border-radius: 10px; 
+  margin-bottom: 10px; 
+}
+
+.auth-alt { 
+  margin-top: 10px; 
+  text-align: center; 
+}
+
+.auth-forgot {
+  margin-top: -6px;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.auth-forgot a {
+  font-size: 0.95rem;
+  color: #2d6cdf;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-forgot a:hover {
+  text-decoration: underline;
+}
+
+.pwd-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.pwd-row input {
+  flex: 1;
+}
+
+.pwd-toggle {
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: 1px solid #dcdfe3;
+  background: #f1f3f5;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.pwd-toggle:hover {
+  background: #e6e8eb;
+}
+
+.pass-forgot {
+  margin: 0;
+  font-size: 14px;
+}

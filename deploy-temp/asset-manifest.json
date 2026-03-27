@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/static/css/main.94510354.css",
+    "main.js": "/static/js/main.1236bc21.js",
+    "static/media/pills.jpg": "/static/media/pills.93cf5c1afc8977899ea5.jpg",
+    "static/media/buscar.png": "/static/media/buscar.d15cb27f85d1e208dfd5.png",
+    "static/media/precios.png": "/static/media/precios.0fa971180d0fcd7e4eab.png",
+    "static/media/mejor_producto.png": "/static/media/mejor_producto.c9b0b90af11bff9a92d6.png",
+    "static/media/alerta.png": "/static/media/alerta.f9b97f68282a420c3e27.png",
+    "index.html": "/index.html",
+    "main.94510354.css.map": "/static/css/main.94510354.css.map",
+    "main.1236bc21.js.map": "/static/js/main.1236bc21.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.94510354.css",
+    "static/js/main.1236bc21.js"
+  ]
+}

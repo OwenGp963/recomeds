@@ -1,0 +1,17 @@
+.rm-footer {
+  margin-top: 40px; background: #fff;
+  border-top: 1px solid var(--border);
+}
+.rm-footer__inner {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 12px; padding: 18px 0;
+  color: var(--muted); font-size: 14px;
+}
+.rm-footer a {
+  color: var(--muted); text-decoration: none; margin-left: 12px;
+}
+.rm-footer a:hover { color: var(--primary); }
+
+@media (max-width: 720px) {
+  .rm-footer__inner { flex-direction: column; }
+}

@@ -1,0 +1,5 @@
+{
+    "appService.showBuildDuringDeployPrompt": false,
+    "appService.defaultWebAppToDeploy": "/subscriptions/ea14771f-2748-4cca-927c-0021e0972273/resourceGroups/recomeds-rg/providers/Microsoft.Web/sites/recomeds",
+    "appService.deploySubpath": "."
+}
