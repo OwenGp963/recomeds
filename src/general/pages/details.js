@@ -455,7 +455,7 @@ export default function Details() {
                 toast.success("Enlace copiado");
               }}
             >
-              Compartir
+              Copiar Link
             </button>
           </div>
 
