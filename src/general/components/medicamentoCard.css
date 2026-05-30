@@ -1,13 +1,17 @@
-/* ====== Card contenedora ====== */
+/* =========================================
+   Card contenedora
+========================================= */
+
 .med-card {
   position: relative;
   background: var(--card);
   border-radius: 18px;
   box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
   padding: 14px 14px 16px;
-  display: flex;  
+  display: flex;
   flex-direction: column;
   height: 100%;
+  min-height: 310px;
   transition: transform 0.12s ease, box-shadow 0.12s ease;
 }
 
@@ -16,11 +20,15 @@
   box-shadow: 0 14px 32px rgba(15, 23, 42, 0.12);
 }
 
-/* ====== Botón de favorito (estrella) ====== */
+/* =========================================
+   Botón de favorito
+========================================= */
+
 .med-card__fav {
   position: absolute;
   top: 10px;
   right: 12px;
+  z-index: 2;
   width: 30px;
   height: 30px;
   border-radius: 999px;
@@ -33,7 +41,7 @@
   justify-content: center;
   font-size: 18px;
   color: #9ca3af;
-  transition: background 0.02s ease, color 0.02s ease, transform 0.08s ease;
+  transition: background 0.12s ease, color 0.12s ease, transform 0.08s ease;
 }
 
 .med-card__fav:hover {
@@ -42,12 +50,16 @@
 }
 
 .med-card__fav.is-fav {
-  color: #f59e0b; /* estrella dorada */
+  color: #f59e0b;
 }
 
-/* ====== Imagen ====== */
+/* =========================================
+   Imagen
+========================================= */
+
 .med-card__image-wrap {
   width: 100%;
+  height: 130px;
   margin-bottom: 12px;
   border-radius: 14px;
   background: #fff;
@@ -55,16 +67,17 @@
   display: flex;
   align-items: center;
   justify-content: center;
-
-  /* tamaño razonable sin verse gigante */
-  aspect-ratio: 4 / 3; /* mantiene proporción 4:3 */
 }
 
 .med-card__image {
-  max-width: 100%;
+  max-width: 88%;
   max-height: 100%;
-  object-fit: contain; /* que no se deforme */
+  object-fit: contain;
   transition: transform 0.18s ease;
+}
+
+.med-card:hover .med-card__image {
+  transform: scale(1.03);
 }
 
 .med-card__image--placeholder {
@@ -72,55 +85,173 @@
   color: var(--muted);
 }
 
-.med-card:hover .med-card__image {
-  transform: scale(1.03);
-}
+/* =========================================
+   Cuerpo de la card
+========================================= */
 
-/* ====== Cuerpo de la card ====== */
 .med-card__body {
   display: flex;
   flex-direction: column;
   gap: 4px;
-  height: 100%;
+  flex: 1;
 }
 
-/* ====== Texto ====== */
+/* =========================================
+   Textos
+========================================= */
+
 .med-card__title {
   font-size: 15px;
   font-weight: 700;
   color: #111827;
   margin: 0 0 2px;
   line-height: 1.25;
+
+  /* Evita que nombres largos rompan la tarjeta */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .med-card__farmacia {
   font-size: 14px;
   color: var(--primary-600);
   margin: 0;
+  line-height: 1.3;
 }
 
 .med-card__activos {
   font-size: 12px;
   color: var(--muted);
   margin: 0 0 6px;
-}
+  line-height: 1.3;
 
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
 
 .med-card__price {
-  font-size: 15px;
-  font-weight: 600;
+  font-size: 17px;
+  font-weight: 800;
   color: var(--primary-600);
-  margin: 4px 0 8px;
+  margin: 6px 0 10px;
 }
+
+/* =========================================
+   Link / Botón de detalles
+========================================= */
 
 .med-card__link {
   margin-top: auto;
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--primary);
+  color: #fff;
+  text-align: center;
   font-size: 13px;
   font-weight: 600;
-  color: var(--primary);
   text-decoration: none;
+  transition: background 0.12s ease, transform 0.08s ease;
 }
 
 .med-card__link:hover {
-  text-decoration: underline;
+  text-decoration: none;
+  background: var(--primary-600);
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   Tablet / iPad
+========================================= */
+
+@media (max-width: 980px) {
+  .med-card {
+    min-height: 300px;
+    padding: 14px;
+    border-radius: 16px;
+  }
+
+  .med-card__image-wrap {
+    height: 120px;
+    margin-bottom: 10px;
+  }
+
+  .med-card__image {
+    max-width: 86%;
+  }
+
+  .med-card__title {
+    font-size: 14px;
+  }
+
+  .med-card__farmacia {
+    font-size: 13px;
+  }
+
+  .med-card__activos {
+    font-size: 12px;
+  }
+
+  .med-card__price {
+    font-size: 16px;
+    margin: 5px 0 9px;
+  }
+
+  .med-card__link {
+    padding: 9px 10px;
+    font-size: 12.5px;
+  }
+}
+
+/* =========================================
+   Celular
+========================================= */
+
+@media (max-width: 600px) {
+  .med-card {
+    min-height: 290px;
+    padding: 14px;
+  }
+
+  .med-card__image-wrap {
+    height: 125px;
+  }
+
+  .med-card__title {
+    font-size: 14px;
+  }
+
+  .med-card__farmacia {
+    font-size: 13px;
+  }
+
+  .med-card__price {
+    font-size: 16px;
+  }
+}
+
+/* =========================================
+   Celular pequeño
+========================================= */
+
+@media (max-width: 360px) {
+  .med-card {
+    padding: 12px;
+    min-height: 280px;
+  }
+
+  .med-card__image-wrap {
+    height: 115px;
+  }
+
+  .med-card__fav {
+    width: 28px;
+    height: 28px;
+    font-size: 16px;
+  }
 }
